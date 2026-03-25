@@ -1,0 +1,9 @@
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.logs
+.env
+application-prod.properties
+application-local.properties
